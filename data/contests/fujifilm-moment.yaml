@@ -17,6 +17,10 @@ fee: paid
 street_photo_relevance: core
 rights_tags: []
 gallery_urls:
+  - url: "https://momentstreetphoto.pl/en/article/results-7"
+    label: "2026 届"
+    label_en: "2026"
+    edition: "2026"
   - url: "https://2024.momentstreetphoto.pl"
     label: "2024 届"
     label_en: "2024"
